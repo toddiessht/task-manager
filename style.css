@@ -1,0 +1,81 @@
+.container {
+        max-width: 1570px;
+    width: 70%;
+    padding: 15px 65px;
+    margin-right: auto;
+    margin-left: auto;
+        background: antiquewhite;
+            border-radius: 20px;
+}
+h2 {
+    text-align: center;
+    margin: 0;
+    padding-bottom: 15px;
+    color: #ff5474;
+    font-size: 30px;
+}
+.filters {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+.pink_theme {
+    text-decoration: none;
+    color: antiquewhite;
+    font-size: 18px;
+    line-height: 14px;
+    font-weight: 700;
+    border-radius: 10px;
+    background-color: #ff5474;
+    padding: 14px 10px;
+    display: flex;
+    justify-content: center;
+    max-width: 465px;
+}
+a.filter-btn.active {
+    border: solid 1px red;
+}
+.task-item {
+    padding: 17px;
+    display: flex;
+    gap: 15px;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+input[type="text"] {
+    width: 100%;
+    border: solid 1px #979797;
+    padding: 10px;
+    color: #707070;
+    border-radius: 8px;
+}
+.update__form {
+    display: flex;
+    gap: 10px;
+}
+button {
+    padding: 14px 30px;
+    background: #ff6781;
+    border-radius: 2px;
+    font-weight: 600;
+    font-size: 18px;
+    text-decoration-line: none;
+    color: #ffffff;
+    display: flex;
+    width: max-content;
+    border: none;
+    border-radius: 10px;
+}
+.logout__btn {
+    padding-top: 15px;
+}
+.form__on-index {
+        display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.form__on-index:first-child {
+
+    padding-bottom: 40px;
+}
